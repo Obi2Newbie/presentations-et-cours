@@ -16,6 +16,8 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Année : [X] M1 &nbsp;&nbsp; [ ] M2
 - Groupe de TD (si connu) :
 
+Je suis présent au cours à 14h00
+
 ## 2. Parcours
 
 - Diplôme d'entrée (licence, BUT, école, autre) et année d'obtention : Licence 2021 et 2026
@@ -151,4 +153,3 @@ Cochez les cases avec un `x` (`[x]`). Écrivez vos réponses sous chaque « Rép
 
 Merci. Vos réponses permettront d'ajuster le rythme et les exemples du module.
 
-Je suis présent au cours à 14h00
